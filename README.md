@@ -27,3 +27,12 @@ project_bmh/
 └── results/
     ├── tables/                 # JSON and CSV outputs
     └── figures/                # Generated PNG figures
+
+Tested on Windows / Python 3.13 (CPU-only PyTorch is sufficient and faster for small graphs):
+
+Setup and Reproduction
+
+pip install numpy scipy scikit-learn matplotlib
+pip install torch --index-url https://download.pytorch.org/whl/cpu
+python run_all.py
+
