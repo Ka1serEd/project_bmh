@@ -2,7 +2,7 @@
 
 Final project for AI Through the Lens of Mathematics, Team 5010(Eduard Begliarov).
 
-This project tests whether permutation-equivariant metric features—Leinster's node magnitude weights $w(t) = Z(t)^{-1}\mathbf{1}$ and Blurred Magnitude Homology (BMH) Betti numbers $\beta_0^{\mathrm{BMH}}(r), \beta_1^{\mathrm{BMH}}(r)$—break the 1-WL expressivity limit of standard MPNNs (Lecture 4, Slide 29) and whether they help on real molecular and citation graphs.
+This project tests whether permutation-equivariant metric features—Leinster's node magnitude weights $w(t) = Z(t)^{-1}\mathbf{1}$ and Blurred Magnitude Homology (BMH) Betti numbers $\beta_0^{\mathrm{BMH}}(r), \beta_1^{\mathrm{BMH}}(r)$—break the 1-WL expressivity limit of standard MPNNs and whether they help on real molecular and citation graphs.
 
 ## Repository Structure
 
